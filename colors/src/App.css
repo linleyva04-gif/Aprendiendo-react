@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800;900&display=swap');
+
+
+body{
+  font-family: 'Nunito', sans-serif;
+  padding: 20px;
+  background: linear-gradient(#FAFAFA 20%, purple);
+}
+
+.paletColor{
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #7EACB5;
+}
+
+.paletColor input[type="text"] {
+  font-size: inherit;
+  padding: 12px 13px;
+  border: 5;
+  border-radius: 10px;
+  border-color: #7EACB5;
+}
+
+.paletColor input[type="submit"]{
+  border: 0;
+  padding: 12px;
+  font-size: inherit;
+  border-radius: 10px;
+  background-color: #7EACB5;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.color-box{
+  margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.single-card{
+  width: 200px;
+  height: 180px;
+  display: flex;
+  border-radius: 10px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: .3s;
+
+}
+
+.single-card .content{
+   text-align: center;
+    padding: 8px 25px;
+    border-radius: 10px;
+    display: none;
+}
+
+.single-card:hover{
+  transform: scale(1.05);
+}
+
+.single-card:hover .content{
+  background: #d6d6dc9c;
+  display: block;
+}
+
+.error{
+  color: red;
+  font-weight: bolder;
+}
+
+
+.single-card button {
+    background-color: transparent;
+    border: 0px;
+    border-radius: 9px;
+    width: 60px;
+    cursor: pointer;
+    margin-top: 7px;
+}
+
+.copy-alert{
+  color: gray;
+}
