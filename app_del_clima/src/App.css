@@ -1,0 +1,101 @@
+html, body, #root {
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+}
+
+body {
+    display: flex;
+    color: darkblue;
+    text-align: center;
+}
+
+.main-layout {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+
+
+.search-Bar{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.search-Bar input[type = "text"]{
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    padding: 10px 16px;
+    color: inherit;
+    font-size: 1rem;
+    width: 300px;
+    outline: none;
+}
+
+.search-Bar input[type = "submit"]{
+    background: rgba(255, 255, 255, 0.25);
+    border: none;
+    border-radius: 12px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: 600;
+    color: inherit;
+    transition: background 0.2s;
+}
+.search-Bar input[type = "submit"]:hover{
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.top-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    margin: 50px;
+}
+
+.description{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.animaciones img {
+    animation: flotar 3s ease-in-out infinite;
+}
+
+.animaciones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.city-data{
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 24px;
+    padding: 2rem;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    width: 600px;
+    margin: 2rem;
+    text-align: center;
+}
+
+.city-data h2 {
+    font-size: 4rem;
+    font-weight: 300;
+    margin: 0;
+    letter-spacing: -2px;
+}
+
+.main-layout {
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
